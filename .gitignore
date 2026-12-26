@@ -1,0 +1,13 @@
+# Compiled binaries (Windows and macOS)
+*.exe
+*.out
+*.o
+*.dSYM/
+solution
+
+# VS Code Code Runner temp files
+tempCodeRunnerFile*
+
+# OS files
+.DS_Store
+Thumbs.db
